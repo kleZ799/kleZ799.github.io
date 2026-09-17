@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Parth Bhadana</title>
-<meta name="description" content="Parth Bhadana — independent developer, maker of ClipMint.">
+<title>ClipMint — turn long videos into Shorts</title>
+<meta name="description" content="ClipMint is a free, open-source desktop app that turns long videos into YouTube Shorts on your own PC, and can upload them to your YouTube channel.">
 <!-- Proves to Google Search Console that this site belongs to its owner, which
      Google's OAuth branding review for ClipMint needs. Removing it un-verifies it. -->
 <meta name="google-site-verification" content="Lge57H8QSGDn8R-JYkWi4zFzk-WNQsPT2nCxVKq3afo" />
@@ -15,32 +15,53 @@
   }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 64px 16px; }
-  h1 { font-size: clamp(30px, 6vw, 42px); line-height: 1.15; margin: 0 0 12px; }
-  p { color: var(--text-2); }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 16px; }
+  h1 { font-size: clamp(30px, 6vw, 44px); line-height: 1.15; margin: 0 0 12px; }
+  h2 { font-size: 22px; margin: 34px 0 8px; }
+  p, li { color: var(--text-2); }
+  b { color: var(--text); }
   a { color: var(--link); }
-  .card { display: block; margin: 28px 0; padding: 20px 22px; background: var(--raised); border: 1px solid var(--line);
-          border-radius: 14px; text-decoration: none; color: var(--text); }
-  .card b { font-size: 20px; }
-  .card span { display: block; color: var(--text-2); margin-top: 4px; }
-  .card:hover { border-color: var(--red); }
-  footer { color: var(--text-2); font-size: 14px; display: flex; gap: 18px; flex-wrap: wrap; }
+  .btns { display: flex; gap: 12px; flex-wrap: wrap; margin: 22px 0 8px; }
+  .btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px;
+         font-weight: 600; text-decoration: none; border: 1px solid var(--line); color: var(--text); background: var(--raised); }
+  .btn.primary { background: var(--red); border-color: var(--red); color: #fff; }
+  footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--text-2); font-size: 14px;
+           display: flex; gap: 10px 20px; flex-wrap: wrap; }
 </style>
 </head>
 <body>
 <main>
-  <h1>Parth Bhadana</h1>
-  <p>Independent developer. I build free, open-source tools for creators.</p>
+  <h1>ClipMint</h1>
+  <p>A free, open-source desktop app for Windows, macOS and Linux that turns long videos — stream VODs,
+    podcasts, vlogs, tutorials — into vertical YouTube Shorts, on your own computer.</p>
+  <div class="btns">
+    <a class="btn primary" href="https://github.com/kleZ799/clipmint/releases/latest">Download ClipMint</a>
+    <a class="btn" href="https://klez799.github.io/clipmint/">Features and screenshots</a>
+  </div>
 
-  <a class="card" href="https://klez799.github.io/clipmint/">
-    <b>ClipMint</b>
-    <span>Turn long videos into YouTube Shorts on your own PC, and upload them to your channel.</span>
-  </a>
+  <h2>What it does</h2>
+  <ul>
+    <li>Transcribes your video on your computer and finds the moments most worth posting.</li>
+    <li>Cuts them into 9:16 clips with faces and gameplay framed for Shorts.</li>
+    <li>Drafts titles, descriptions and tags you can edit.</li>
+    <li>Optionally uploads clips to your YouTube channel, now or on a schedule, when you press Upload.</li>
+  </ul>
+
+  <h2>Uploading to YouTube</h2>
+  <p>ClipMint uses <b>YouTube API Services</b>. You sign in on Google's own page; ClipMint never sees your
+    password. It asks to upload videos and to view your YouTube account (to show which channel is connected
+    and check an upload's privacy status). Nothing is uploaded until you press Upload, and your sign-in stays
+    only on your computer. By connecting you agree to the
+    <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and the
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a> applies.</p>
+  <p>Read the <a href="https://klez799.github.io/clipmint/privacy.html">ClipMint privacy policy</a>.
+    You can remove ClipMint's access at any time at
+    <a href="https://security.google.com/settings/security/permissions">Google's permissions page</a>.</p>
 
   <footer>
-    <a href="https://klez799.github.io/clipmint/privacy.html">ClipMint privacy policy</a>
-    <a href="https://github.com/kleZ799">GitHub</a>
-    <a href="https://www.youtube.com/@ParthBhadana799">YouTube</a>
+    <span>Made by Parth Bhadana · MIT licence</span>
+    <a href="https://klez799.github.io/clipmint/privacy.html">Privacy policy</a>
+    <a href="https://github.com/kleZ799/clipmint">Source code</a>
     <a href="mailto:parthbhadana57@gmail.com">parthbhadana57@gmail.com</a>
   </footer>
 </main>
